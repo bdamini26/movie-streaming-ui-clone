@@ -1,0 +1,68 @@
+body{
+background:#0f0f0f;
+color:white;
+font-family:Arial;
+}
+
+/* Navbar */
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#e50914;
+}
+
+/* Hero Section */
+
+.hero{
+height:80vh;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+
+background-size:cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+/* Movie Section */
+
+.movie-section{
+margin-top:50px;
+}
+
+.movie-card{
+overflow:hidden;
+border-radius:10px;
+transition:0.3s;
+}
+
+.movie-card img{
+width:100%;
+border-radius:10px;
+}
+
+.movie-card:hover{
+transform:scale(1.08);
+}
+
+/* Footer */
+
+footer{
+margin-top:50px;
+text-align:center;
+padding:20px;
+background:#111;
+}
